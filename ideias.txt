@@ -1,0 +1,16 @@
+Projetos com DataManager:
+Salvar um numero que eu escolhi. apos entrar dnv ele carrega e mostra na tela.
+
+
+Currency:
+Ao tocar no bloco ganho moedas, elas mostram na tela. see eu juntar 100 moeadas eu ganho 1 especial nova, que vai mostrar na tela tbm.
+
+AtributesSystem:
+Criar atributos e por um botão que aumenta força ou vitalidade.
+Mostrar na tela a estatistica.
+
+ProgressionSystem:
+Criar um sistema de nivel, quando eu clico no botão ganho xp, apos ganhar uma certa quantidade de xp upo de nivel.
+
+Tudo misturado:
+Criar um botão de estatisticas com pontos, apos eu subir de nivell eu ganho pontos pra colocar, ao clicar no bloco gnaho moeda que pode gastar em outra loja Ui. no final tudo deve estar salvo.
